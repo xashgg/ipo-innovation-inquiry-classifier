@@ -47,5 +47,5 @@ uv run --locked python scripts/validate_labels.py input.csv input_classified.csv
 - [SKILL.md](SKILL.md) — Agent 分类流程、证据规则和输入输出规范。
 - [references/codebook.md](references/codebook.md) — 变量定义、编码规则和案例。
 - [scripts/validate_labels.py](scripts/validate_labels.py) — CSV 结构和标签一致性验证。
-- [AGENT.md](AGENT.md) — Agent 与项目维护规范。
+- [AGENTS.md](AGENTS.md) — Agent 与项目维护规范。
 - [CHANGELOG.md](CHANGELOG.md) — 版本历史及重要变更记录。

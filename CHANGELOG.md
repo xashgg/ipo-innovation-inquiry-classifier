@@ -5,7 +5,7 @@ Significant changes to the skill, including coding rules, evidence policy, input
 ## Documentation and repository setup — 2026-12-22
 
 - Added English and Simplified Chinese README files explaining the scope, classification framework, usage and validation.
-- Added `AGENT.md` and the standard `AGENTS.md` entry point with maintenance and reproducibility instructions, including the requirement to record significant changes in this changelog.
+- Added project maintenance and reproducibility instructions, including the requirement to record significant changes in this changelog. Consolidated them into the standard `AGENTS.md` file and corrected both README references.
 - Added Git exclusions for local environments, caches, credentials and research CSV files.
 - Coding version remains 1.3.0 because the classification protocol and validator are unchanged.
 

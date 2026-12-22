@@ -47,5 +47,5 @@ For a new local uv environment, first initialize it with `uv init --bare --pytho
 - [SKILL.md](SKILL.md) — agent workflow and exact classification contract.
 - [references/codebook.md](references/codebook.md) — variable definitions, coding rules and examples.
 - [scripts/validate_labels.py](scripts/validate_labels.py) — structural validation utility.
-- [AGENT.md](AGENT.md) — project maintenance and agent instructions.
+- [AGENTS.md](AGENTS.md) — project maintenance and agent instructions.
 - [CHANGELOG.md](CHANGELOG.md) — version history and significant changes.
